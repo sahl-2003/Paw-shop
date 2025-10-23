@@ -1,0 +1,4 @@
+Transaction: Total Rs1000.0 | Items: 1
+Transaction: Total Rs300.0 | Items: 1
+Transaction: Total Rs400.0 | Items: 1
+Transaction: Total Rs1000.0 | Items: 1

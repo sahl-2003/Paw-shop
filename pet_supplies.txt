@@ -1,0 +1,45 @@
+1 | dog | Rope toy | Rs500.0 | Stock: 16
+2 | rabbit | Water bottle | Rs200.0 | Stock: 14
+3 | guinea pig | Squeaky ball | Rs600.0 | Stock: 10
+4 | ferret | Plush toy | Rs700.0 | Stock: 9
+5 | cat | Plush toy | Rs1200.0 | Stock: 6
+7 | guinea pig | Nylon harness | Rs350.0 | Stock: 9
+8 | dog | Chew toy | Rs800.0 | Stock: 9
+9 | rabbit | Plush toy | Rs500.0 | Stock: 13
+10 | ferret | Water bottle | Rs250.0 | Stock: 7
+11 | dog | Plush toy | Rs700.0 | Stock: 6
+12 | hamster | Toy | Rs350.0 | Stock: 16
+13 | guinea pig | Cage | Rs1000.0 | Stock: 6
+14 | dog | Padded harness | Rs950.0 | Stock: 6
+15 | rabbit | Chew toy | Rs400.0 | Stock: 8
+16 | hamster | Toy | Rs700.0 | Stock: 7
+17 | guinea pig | Chew toy | Rs350.0 | Stock: 12
+18 | ferret | Plush toy | Rs300.0 | Stock: 11
+19 | dog | Food | Rs1400.0 | Stock: 13
+20 | rabbit | Cage | Rs380.0 | Stock: 10
+21 | dog | Plush toy | Rs400.0 | Stock: 8
+22 | hamster | Food | Rs300.0 | Stock: 8
+23 | dog | Padded harness | Rs1100.0 | Stock: 6
+24 | rabbit | Cage | Rs600.0 | Stock: 7
+25 | cat | Toy | Rs450.0 | Stock: 5
+1 | cat | Food | Rs800.0 | Stock: 8
+2 | ferret | Chew toy | Rs600.0 | Stock: 7
+3 | dog | Shampoo | Rs750.0 | Stock: 5
+4 | rabbit | Grooming brush | Rs400.0 | Stock: 8
+5 | guinea pig | Adjustable harness | Rs800.0 | Stock: 7
+6 | hamster | Collar | Rs350.0 | Stock: 12
+7 | dog | Rope toy | Rs600.0 | Stock: 20
+8 | ferret | Chew toy | Rs450.0 | Stock: 15
+9 | cat | Toy | Rs400.0 | Stock: 12
+10 | dog | Nylon harness | Rs1600.0 | Stock: 13
+11 | ferret | Cage | Rs1500.0 | Stock: 5
+12 | cat | Shampoo | Rs650.0 | Stock: 4
+13 | rabbit | Chew toy | Rs500.0 | Stock: 19
+14 | guinea pig | Water bottle | Rs260.0 | Stock: 13
+15 | dog | Rope toy | Rs790.0 | Stock: 15
+16 | cat | Collar | Rs630.0 | Stock: 9
+17 | ferret | Toy | Rs475.0 | Stock: 7
+18 | hamster | Cage | Rs700.0 | Stock: 17
+19 | guinea pig | Chew toy | Rs375.0 | Stock: 17
+20 | dog | Food | Rs488.0 | Stock: 7
+21 | rabbit | Grooming brush | Rs400.0 | Stock: 10
